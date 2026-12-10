@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: academia-pgn-238
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
